@@ -1,0 +1,1 @@
+{"uuid":"384e5a66-1d28-4314-ab14-71c001774781","children":["bceb635b-abb0-4f67-ba5e-15e50eaac5a9"],"befores":[{"name":"com.hooks.Hooks.login()","status":"passed","statusDetails":{"known":false,"muted":false,"flaky":false},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1797329239686,"stop":1797329245432}],"afters":[]}
